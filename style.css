@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.layout {
+    display: flex;
+    gap: 20px;
+
+    padding: 20px;
+}
+
+.lado-izq {
+    width: 350px;
+
+    padding-right: 20px;
+
+}
+
+.lado-izq h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.lado-izq ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.lado-izq li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+
+}
+
+.cuerpo {
+    flex: 1;
+
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.cuerpo h1,
+.cuepo h2,
+.cuepo h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.cuerpo p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+
+}
+
+.columnas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.columnas p {
+    flex: 1 1 45%;
+}
+
+.filas {
+    display: block;
+}
+
+.filas p {
+    width: 100%;
+    margin-bottom: 15px;
+}

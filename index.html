@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML & CSS: Curso práctico avanzado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layout">
+        <div class="lado-izq">
+            <h3>Datos del libro</h3>
+            <ul>
+                <li>Autor: John Doe</li>
+                <li>Año: 2025</li>
+                <li>Editorial: Ejemplo Press</li>
+            </ul>
+        </div>
+        <div class="cuerpo">
+            <h1 id="titulo">HTML & CSS: Curso práctico avanzado</h1>
+
+            <h2 id="subtitulo">Descripción del libro</h2>
+            <p id="descripcion">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce imperdiet mollis sem commodo vestibulum.
+                Phasellus vehicula posuere odio, vitae molestie velit consectetur sed. Aenean sollicitudin turpis nisi,
+                eu malesuada enim facilisis non. Vestibulum a sodales tortor, vel rutrum diam. Donec luctus quis felis
+                et tempus. Morbi dolor mauris, condimentum et risus placerat, porttitor dignissim erat. Vestibulum dolor
+                lacus, rhoncus sed elit nec, dapibus congue elit. Phasellus dictum facilisis fringilla. Pellentesque
+                habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Integer malesuada
+                sapien felis, nec cursus sem ornare id.
+            </p>
+            <p>
+                Duis tempus arcu a aliquam hendrerit. Suspendisse urna turpis, eleifend in semper et, rutrum a tellus.
+                Donec eget dictum quam, at interdum velit. Sed sapien dui, bibendum quis mattis nec, malesuada quis
+                nisi. Aenean ac nisl vitae mi malesuada mollis sit amet at arcu. In feugiat consequat neque id cursus.
+                Aliquam lacinia, turpis sed semper commodo, sapien mi vulputate leo, eu ullamcorper diam ligula quis
+                erat. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.
+                Quisque id ligula auctor, bibendum risus quis, efficitur urna. Morbi sodales dapibus augue, eget
+                venenatis risus vehicula a. In hac habitasse platea dictumst.
+            </p>
+            <h3>Contenido del libro</h3>
+            <div id="contenido" class="filas">
+                <p>
+                    Nam at lorem hendrerit, placerat lorem vitae, ornare quam. Class aptent taciti sociosqu ad litora
+                    torquent per conubia nostra, per inceptos himenaeos. Nulla imperdiet consectetur facilisis. Nam nec
+                    elit vitae elit finibus varius. Maecenas lobortis ligula nibh, at feugiat massa vehicula at. Vivamus
+                    magna eros, venenatis et mi vel, hendrerit feugiat massa. Aenean cursus vestibulum nunc mollis
+                    porttitor. Donec in enim varius, auctor urna imperdiet, rutrum erat. Vestibulum at malesuada sapien.
+                    Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Donec
+                    faucibus tellus ipsum, in fringilla libero accumsan ut. In eget arcu non tortor convallis aliquam.
+                    Nulla facilisi. Praesent vel diam sit amet odio efficitur interdum. Aliquam at quam facilisis,
+                    elementum nunc at, placerat ipsum. Donec tempus lobortis velit eu semper.
+                </p>
+                <p>
+                    Nulla et sodales dui. Maecenas ornare fringilla turpis, eu cursus dolor aliquet vel. In et elit eget
+                    urna blandit euismod ac ut tellus. Quisque aliquam, arcu ut accumsan cursus, sapien erat egestas
+                    tortor, ut molestie velit mi sit amet mauris. Maecenas sit amet vehicula odio. Sed vel sollicitudin
+                    sem, facilisis finibus nunc. Nunc non nisl dignissim, cursus odio sed, lacinia tortor. Donec in erat
+                    et velit pretium bibendum vitae nec dolor. Quisque nec aliquam ipsum. Aliquam convallis dictum
+                    sapien. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Etiam
+                    auctor nulla sem, a finibus purus condimentum ut. Vivamus nisi nisl, semper in sapien suscipit,
+                    dictum volutpat enim. Sed tristique est sollicitudin odio volutpat, ac ultricies mauris suscipit.
+                    Aliquam condimentum imperdiet nibh, sed sagittis quam.
+                </p>
+            </div>
+
+            <div id="imagen" style="margin-top: 20px;"></div>
+            <div style="margin-top: 20px;">
+                <button onclick="ordenarContenido()">Ordenar contenido</button>
+                <button onclick="cambiarTitulo()">Cambiar titulo</button>
+                <button onclick="cambiarColores()">Cambiar colores</button>
+                <button onclick="agregarImagen()">Agregar imagen</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
